@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "rookzo-month-end-close": {
+      "type": "http",
+      "url": "https://accounting.rookzo.com/mcp/month-end-close"
+    },
+    "rookzo-cfo": {
+      "type": "http",
+      "url": "https://accounting.rookzo.com/mcp/cfo"
+    },
+    "rookzo-cpa-prep": {
+      "type": "http",
+      "url": "https://accounting.rookzo.com/mcp/cpa"
+    }
+  }
+}

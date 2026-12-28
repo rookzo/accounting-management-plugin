@@ -1,0 +1,28 @@
+{
+  "name": "accounting-management-by-rookzo",
+  "displayName": "Accounting Management by Rookzo",
+  "version": "1.0.0",
+  "description": "Accounting management workflows for US business owners and finance teams: month-end close, payout reconciliation, receivables, cash flow, exception review, and accountant handoff. Includes supplied-fact controller workpapers and existing Rookzo Accounting connectors; their own account permissions and plan limits apply.",
+  "author": {
+    "name": "Rookzo (Lulu Digital)",
+    "email": "info@rookzo.com",
+    "url": "https://accounting.rookzo.com"
+  },
+  "homepage": "https://accounting.rookzo.com/accounting-management",
+  "repository": "https://github.com/rookzo/accounting-management-plugin",
+  "documentationUrl": "https://accounting.rookzo.com/ai-agents/claude",
+  "supportUrl": "https://accounting.rookzo.com/",
+  "privacyPolicyUrl": "https://accounting.rookzo.com/privacy",
+  "termsOfServiceUrl": "https://accounting.rookzo.com/terms",
+  "keywords": [
+    "accounting management",
+    "accounting controls",
+    "month-end close",
+    "bank reconciliation",
+    "receivables",
+    "cash flow",
+    "budget variance",
+    "bookkeeping",
+    "controller"
+  ]
+}
