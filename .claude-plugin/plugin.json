@@ -24,5 +24,6 @@
     "budget variance",
     "bookkeeping",
     "controller"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
